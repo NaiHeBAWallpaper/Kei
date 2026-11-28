@@ -50,7 +50,8 @@ const subtitleLocales = {
 	Chinese: 'zh-Hans',
 	TraditionalChinese: 'zh-Hant',
 	Japanese: 'ja',
-	Korean: 'ko'
+	Korean: 'ko',
+	Thai: 'th'
 };
 let isVoicelinePlaying = false;
 
@@ -69,21 +70,22 @@ const AUDIO_DETAIL = [
 				"私が消えることはありません。"
 			],
 			English: [
-				"Please don’t worry.",
-				"I won’t disappear."
+				"Don't worry.",
+				"I won't disappear."
 			],
 			Chinese: [
 				"别担心。",
 				"我是不会消失的。"
 			],
 			TraditionalChinese: [
-				"別擔心。",
-				"我是不會消失的。"
+				"請不要擔心。",
+				"我不會消失的。"
 			],
 			Korean: [
-				"걱정 마",
-				"난 사라지지 않을거야."
-			]
+				"걱정하지 말아요.",
+				"전 사라지지 않아요."
+			],
+			Thai: ["ไม่ต้องกังวลนะคะ","ฉันไม่หายไปไหนหรอกค่ะ"]
 		}
 	},
 	{
@@ -93,21 +95,22 @@ const AUDIO_DETAIL = [
 				"私は、どんな手を使ってでも生き残ってやるつもりですから。"
 			],
 			English: [
-				"If anything, it’s quite the opposite.",
-				"I intend to survive, no matter what it takes."
+				"It'll be the opposite, in fact.",
+				"I will struggle to survive no matter what it takes."
 			],
 			Chinese: [
 				"恰恰相反。",
 				"不管用什么手段，我都会活下去。"
 			],
 			TraditionalChinese: [
-				"恰恰相反。",
-				"不管用什麼手段，我都會活下去。"
+				"反而，正好相反。",
+				"我，無論用什麼方法都打算活下去。"
 			],
 			Korean: [
-				"사실, 그건 바로 그 반대입니다.",
-				"난 살아남을 계획이야 무슨 일이든"
-			]
+				"오히려 그 반대죠.",
+				"무슨 수를 써서라도 아득바득 살아남아 줄 생각이니까요."
+			],
+			Thai: ["จะตรงกันข้ามด้วยซ้ำค่ะ","ไม่ว่าจะต้องใช้วิธีไหน ฉันก็จะดิ้นรนมีชีวิตต่อให้ได้ค่ะ"]
 		}
 	},
 	{
@@ -117,21 +120,22 @@ const AUDIO_DETAIL = [
 				"私だって最後まで、絶対に諦めたりしません。"
 			],
 			English: [
-				"If you won’t abandon this world, Sensei,",
-				"then neither will I. Not until the very end."
+				"If Sensei does not give up on this world...",
+				"I too, will never give up."
 			],
 			Chinese: [
 				"如果老师不抛弃这个世界的话。",
 				"那我到最后也不会放弃的。"
 			],
 			TraditionalChinese: [
-				"如果老師不拋棄這個世界的話。",
-				"那我到最後也不會放棄的。"
+				"既然老師不放棄這個世界，",
+				"我也直到最後都絕對不會放棄。"
 			],
 			Korean: [
-				"이 세상을 버리지 않는다면, 선생님,",
-				"나도 그러지 않을 겁니다. 마지막까지요."
-			]
+				"선생님이 이 세계를 포기하지 않는다면.",
+				"저 역시, 언제까지나 포기하지 않을 생각이고요."
+			],
+			Thai: ["ถ้าคุณครูไม่ยอมแพ้ ต่อโลกใบนี้","ฉันก็จะ ไม่มีวันยอมแพ้ค่ะ"]
 		}
 	},
 	{
@@ -141,45 +145,47 @@ const AUDIO_DETAIL = [
 				"私はずっとここにいます。"
 			],
 			English: [
-				"So it’s all right… Truly, it is.",
-				"I’ll remain here. Always."
+				"So... It's okay. Everything is okay.",
+				"I'll continue to be here."
 			],
 			Chinese: [
 				"所以放心吧……绝对，没问题的。",
 				"我会一直在这里。"
 			],
 			TraditionalChinese: [
-				"所以放心吧……絕對，沒問題的。",
-				"我會一直在這裡。"
+				"所以沒事的……絕對，沒事的。",
+				"我會一直待在這裡。"
 			],
 			Korean: [
-				"그래서 괜찮아요, 정말 그렇습니다.",
-				"난 항상 여기 있을 거야"
-			]
+				"그러니까…… 괜찮아요. 전부 괜찮아요.",
+				"저는, 쭉 여기에 있을 거예요."
+			],
+			Thai: ["เพราะงั้น... ไม่เป็นไรหรอกค่ะ ทุกอย่างจะไม่เป็นไรค่ะ","ฉันจะอยู่ที่นี่ไปตลอดค่ะ"]
 		}
 	},
 	{
 		dialog: {
 			Japanese: [
-				"ここだけの話ですけど……私は―― ",
+				"ここだけの話ですけど……私は――",
 				"先生のこと、嫌いじゃありませんから。"
 			],
 			English: [
-				"Just between us… I—",
-				"I don’t dislike you, Sensei."
+				"I'm just saying this here... But I...",
+				"...don't hate you that much."
 			],
 			Chinese: [
 				"这话我只在这里说……我——",
 				"并不讨厌老师呢。"
 			],
 			TraditionalChinese: [
-				"這話我只在這裡說……我——",
-				"並不討厭老師呢。"
+				"偷偷告訴你……我呢──",
+				"對於老師，並不覺得討厭。"
 			],
 			Korean: [
-				"우리 사이만...",
-				"난 당신을 싫어하지 않아요, 선생님"
-			]
+				"여기에서만 하는 말이지만…… 저는……",
+				"선생님을, 그렇게 싫어하지 않으니까요."
+			],
+			Thai: ["ถึงฉันจะพูดแค่ที่นี่เท่านั้น... แต่ฉัน...","ก็ไม่ได้ไม่ชอบคุณครู ขนาดนั้นหรอกค่ะ"]
 		}
 	}
 ];
@@ -292,7 +298,7 @@ function playVoiceline() {
 			track.play().catch(finish);
 
 			if (dialogBox) {
-				textbox.textContent = dialog[window.selectedLanguage][index];
+				textbox.textContent = getSubtitleText(dialog, window.selectedLanguage, index);
 				textbox.style.opacity = 1;
 			}
 		},
@@ -534,6 +540,16 @@ function applyPinch(skeleton, delta) {
 	pinchBone.y += pinchOffset.y * weight;
 }
 
+function getSubtitleText(dialog, language, index) {
+	let text = dialog?.[language]?.[index];
+	if (text == null && language === 'Thai') {
+		language = 'English';
+		text = dialog?.[language]?.[index];
+	}
+	textbox.lang = subtitleLocales[language];
+	return text ?? "";
+}
+
 function updateSubtitleLanguage() {
 	let language = subtitleLanguagePreference;
 	if (language === 'auto') {
@@ -547,6 +563,8 @@ function updateSubtitleLanguage() {
 			language = 'Japanese';
 		} else if (primary === 'ko' || primary === 'korean' || primary === 'koreana') {
 			language = 'Korean';
+		} else if (primary === 'th' || primary === 'thai') {
+			language = 'Thai';
 		} else {
 			language = 'English';
 		}
@@ -556,7 +574,7 @@ function updateSubtitleLanguage() {
 	window.selectedLanguage = language;
 	textbox.lang = subtitleLocales[language];
 	const clip = currentTracks.at(-1);
-	if (dialogBox && clip) textbox.textContent = clip.dialog[language][clip.index];
+	if (dialogBox && clip) textbox.textContent = getSubtitleText(clip.dialog, language, clip.index);
 }
 
 function init() {
