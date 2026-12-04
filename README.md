@@ -1,3 +1,5 @@
+![Kei wallpaper preview](assets/loading.jpg)
+
 # Kei
 
 A Blue Archive web wallpaper for Wallpaper Engine.
